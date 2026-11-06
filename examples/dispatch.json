@@ -1,0 +1,10 @@
+{
+  "fields": [
+    {"name":"id", "type":"sequence", "prefix":"D-", "start":41, "width":4},
+    {"name":"depot", "type":"choice", "values":["west", "east", "north"]},
+    {"name":"boxes", "type":"integer", "min":1, "max":15},
+    {"name":"pickup", "type":"date", "from":"2024-02-27", "to":"2024-03-02"},
+    {"name":"insured", "type":"boolean", "probability":0.8},
+    {"name":"label", "type":"template", "text":"{depot}/{id}"}
+  ]
+}

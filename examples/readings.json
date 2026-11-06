@@ -1,0 +1,8 @@
+{
+  "fields": [
+    {"name":"index", "type":"sequence"},
+    {"name":"sensor", "type":"choice", "values":["window","desk","hall"]},
+    {"name":"celsius", "type":"decimal", "min":17.5, "max":23.8, "digits":1},
+    {"name":"online", "type":"boolean"}
+  ]
+}

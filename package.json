@@ -1,0 +1,13 @@
+{
+  "name": "fixture-loom",
+  "version": "1.0.0",
+  "description": "Воспроизводимые тестовые наборы JSON, JSONL и CSV из декларативной схемы.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Beka (https://github.com/thisisbeka)"
+}
